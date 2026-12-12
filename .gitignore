@@ -1,0 +1,15 @@
+# Exportaciones SCORM con token de acceso incrustado
+**/scorm/
+**/scorm/*.zip
+**/*scorm12*.zip
+
+# Secretos y archivos locales
+.env
+.env.*
+!.env.example
+*.log
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+Desktop.ini
