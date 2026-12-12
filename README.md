@@ -22,6 +22,10 @@ Material educativo de nefrología organizado por tema. Cada curso tiene una carp
 2. Sirve la carpeta raíz del paquete con un servidor web local.
 3. Abre `content/index.html` desde ese servidor.
 
+## Publicación en GitHub Pages
+
+La página de inicio del repositorio enlaza los tres cursos. Para publicarla, ve a **Settings > Pages**, selecciona **Deploy from a branch**, elige `main` y la carpeta `/(root)`, y guarda los cambios. GitHub Pages publicará el sitio en `https://juanzar86.github.io/nefrol/`.
+
 ## Publicación y derechos
 
 Este repositorio no incluye una licencia. Hacer público el material en GitHub no concede por sí mismo permisos para reutilizarlo, modificarlo o redistribuirlo. Añade una licencia solo si tienes autorización y quieres especificar esos permisos.
